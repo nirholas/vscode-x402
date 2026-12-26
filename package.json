@@ -188,10 +188,10 @@
 		"vscode:prepublish": "node build.mjs --production"
 	},
 	"dependencies": {
-		"@solana/kit": "8.6.0",
-		"@x402/core": "2.34.0",
-		"@x402/fetch": "2.34.0",
-		"@x402/svm": "2.34.0",
+		"@solana/kit": "8.7.0",
+		"@x402/core": "2.35.0",
+		"@x402/fetch": "2.35.0",
+		"@x402/svm": "2.35.0",
 		"bs58": "^6.0.0"
 	},
 	"devDependencies": {
